@@ -46,7 +46,4 @@ default = {
     auteur = "barry"
   }
 
-  git add .
-git commit -m 'barry'
-git push
-
+ 
