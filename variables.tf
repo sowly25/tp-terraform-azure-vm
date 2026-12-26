@@ -43,7 +43,7 @@ variable "tags" {
 
 default = {
     projet = "tp-terraform-cloud"
-    auteur = "barry"
+    auteur = barry
   }
 
 
