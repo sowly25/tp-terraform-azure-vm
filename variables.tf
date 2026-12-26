@@ -33,18 +33,16 @@ variable "ssh_source_address" {
   default     = "*"
 }
 
+
 variable "tags" {
-  description = "Étiquettes appliquées aux ressources"
+  description = "Tags associés aux ressources"
   type        = map(string)
+
   default = {
     projet = "tp-terraform-cloud"
+    auteur = "barry"
   }
 }
-
-default = {
-    projet = "tp-terraform-cloud"
-    auteur = barry
-  }
 
 
 
