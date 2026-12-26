@@ -40,3 +40,8 @@ variable "tags" {
     projet = "tp-terraform-cloud"
   }
 }
+
+default = {
+    projet = "tp-terraform-cloud"
+    auteur = "barry"
+  }
